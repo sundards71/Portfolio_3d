@@ -27,6 +27,7 @@ import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 
 import weather from "./weather.png";
+import calculator from "./Calculator.png";
 import tripguide from "./tripguide.png";
 import oraniumtech from "./oraniumtech.png"
 
